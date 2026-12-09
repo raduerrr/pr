@@ -2,7 +2,7 @@
 
 // Адрес сервиса сохранения форм (formcarry / formspree / getform и т. п.).
 // Замените YOUR_FORM_ID на идентификатор своей формы из предыдущих заданий.
-const FORM_ENDPOINT = ""; // Укажите адрес своего сервиса форм (Formcarry / Formspree).
+const FORM_ENDPOINT = "https://formcarry.com/s/Zz2wLuUIn7Y"; // Укажите адрес своего сервиса форм (Formcarry / Formspree).
 const STORAGE_KEY = "gamenode-form";
 const MOBILE_QUERY = "(max-width: 1023px)";
 
